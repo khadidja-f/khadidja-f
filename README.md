@@ -1,7 +1,7 @@
 ## Hi,i'm khadidja✨
 
 💻computer science student/spc:SI</br>
-⚛️  Learning Web Development (HTML, CSS, JavaScript, React) </br>
+⚛️  Learning Web Development (HTML, CSS, JavaScript, React.js) </br>
 🐧 Exploring Linux & Command Line</br>
 🎯  Aspiring Full-Stack Development</br>
 🌱  Passionate about problem-solving & clean code</br>
